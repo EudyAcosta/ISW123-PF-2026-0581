@@ -1,4 +1,4 @@
-\## 2026-12-01 · 1 h
+\## 2026-12-01 ·
 
 \- Hice: creé el repositorio ISW123-PF-2026-0581 en GitHub, lo cloné en Visual Studio y creé el proyecto Windows Forms DealerMotos. Agregué las carpetas Modelos, Servicios y Utilidades y el archivo BITACORA.md.
 
@@ -14,7 +14,7 @@
 
 
 
-\## 2026-12-01 · 1 h 30 min
+\## 2026-12-01 · 35 min
 
 \- Hice: aquí cree la clase base que en nuestro caso es la clase "Motocicleta" y el enum requerido llamado EstadoMoto.
 
@@ -28,7 +28,7 @@
 
 
 
-\## 2026-12-01 · 30 min
+\## 2026-12-01 · 20 min
 
 \- Hice: cree la clase moto, hija de la clase motocicleta la cual por ende hereda marca, modelo y precio, pero en este caso le agregue el cilindraje.
 
