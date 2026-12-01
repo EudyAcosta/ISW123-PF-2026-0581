@@ -8,3 +8,19 @@
 
 \- Commit: "Estructura inicial del proyecto"
 
+
+
+
+
+
+
+\## 2026-12-01 · 1 h 30 min
+
+\- Hice: aquí cree la clase base que en nuestro caso es la clase "Motocicleta" y el enum requerido llamado EstadoMoto.
+
+\- Problema: el constructor tenía un punto y coma que no correspondía, usé un valor del enum que no existía (Nuevo) y el archivo del enum no estaba guardado.
+
+\- Cómo lo resolví: quité el punto y coma y escribí el cuerpo del constructor, cambié a EstadoMoto.Disponible y guardé el archivo.
+
+\- Commit: "Clase base Motocicleta y enum EstadoMoto".
+
