@@ -24,3 +24,17 @@
 
 \- Commit: "Clase base Motocicleta y enum EstadoMoto".
 
+
+
+
+
+\## 2026-12-01 · 30 min
+
+\- Hice: cree la clase moto, hija de la clase motocicleta la cual por ende hereda marca, modelo y precio, pero en este caso le agregue el cilindraje.
+
+\- Problema: solo habia creado la clase sin un metodo que la describiera.
+
+\- Cómo lo resolví: cree el metodo Describir()  cerre la clase moto.
+
+\- Commit: "Clase Moto con cilindraje"
+
