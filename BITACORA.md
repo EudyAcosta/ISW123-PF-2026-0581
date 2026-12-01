@@ -1,4 +1,4 @@
-\## 2026-12-01 ·
+\## 2026-12-01 
 
 \- Hice: creé el repositorio ISW123-PF-2026-0581 en GitHub, lo cloné en Visual Studio y creé el proyecto Windows Forms DealerMotos. Agregué las carpetas Modelos, Servicios y Utilidades y el archivo BITACORA.md.
 
@@ -37,4 +37,20 @@
 \- Cómo lo resolví: cree el metodo Describir()  cerre la clase moto.
 
 \- Commit: "Clase Moto con cilindraje"
+
+
+
+
+
+\## 2026-12-01 · 20 min
+
+\- Hice: cree otra clase hija llamada pasola, que hereda de motocicleta, fue básicamente la misma estructura que la de la clase moto.
+
+\- Problema: ninguno.
+
+\- Cómo lo resolví: ninguno.
+
+\- Commit: se creo clase pasola.
+
+
 
