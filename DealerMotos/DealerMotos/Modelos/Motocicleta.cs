@@ -1,10 +1,15 @@
-﻿    namespace DealerMotos.Modelos;
+﻿using System.Numerics;
 
-    public abstract class Motocicleta
-    {
+namespace DealerMotos.Modelos;
 
+    public abstract class Motocicleta : IFinanciable
+{
 
-       private decimal _precio;
+    private const decimal PorcentajeInicialMinimo = 0.20m;
+    private const int PlazoMaximoMeses = 36;
+    private const decimal TasaAnual = 0.12m; 
+
+    private decimal _precio;
 
         public string Marca { get; set; }
         public string Modelo { get; set; }
@@ -34,9 +39,28 @@
         Estado = EstadoMoto.Disponible;
     }
     
+    public decimal CalcularMontoFinanciado(decimal inicial)
+    {
+        if (inicial < Precio * PorcentajeInicialMinimo)
+            throw new InicialInsuficienteException("La inicial debe ser al menos el 20% del precio.");
 
+        if (inicial >= Precio)
+            throw new ArgumentOutOfRangeException(nameof(inicial),"La inicial no puede ser mayor o igual al precio de la motocicleta.");
 
-
-        public abstract string Describir();
-
+        return Precio - inicial;
     }
+
+    public decimal CalcularCuotaMensual(decimal inicial, int meses)
+    {
+        if (meses < 1 || meses > PlazoMaximoMeses)
+            throw new ArgumentOutOfRangeException(nameof(meses), "El plazo debe estar entre 1 y 36 meses");
+
+        decimal montoFinanciado = CalcularMontoFinanciado(inicial);
+        decimal interes = montoFinanciado * TasaAnual * (meses / 12m);
+        decimal total = montoFinanciado + interes;
+
+        return total / meses;
+    }
+
+    public abstract string Describir();
+}

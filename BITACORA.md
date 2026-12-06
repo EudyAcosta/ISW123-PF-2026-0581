@@ -14,7 +14,7 @@
 
 
 
-\## 2026-12-01 · 35 min
+\## 2026-12-01 · duración 35 min
 
 \- Hice: aquí cree la clase base que en nuestro caso es la clase "Motocicleta" y el enum requerido llamado EstadoMoto.
 
@@ -28,7 +28,7 @@
 
 
 
-\## 2026-12-01 · 20 min
+\## 2026-12-01 · duración 20 min
 
 \- Hice: cree la clase moto, hija de la clase motocicleta la cual por ende hereda marca, modelo y precio, pero en este caso le agregue el cilindraje.
 
@@ -42,7 +42,7 @@
 
 
 
-\## 2026-12-01 · 20 min
+\## 2026-12-01 · duración 20 min
 
 \- Hice: cree otra clase hija llamada pasola, que hereda de motocicleta, fue básicamente la misma estructura que la de la clase moto.
 
@@ -56,17 +56,29 @@
 
 
 
-\## 2026-12-06 · 17min
+\## 2026-12-06 · duración 17min
 
 \- Hice: cree la interfaz IFinanciable agregando dos métodos "CalcularMontoFinanciado" y "CalculatCuotaMensual"
 
-\- Problema: ninguno.	
+\- Problema: ninguno.
 
 \- Cómo lo resolvi: ninguno.
 
 \- Commit: se creo interfaz IFinanciable.
 
 
+
+
+
+\## 2026-12-06 · duración 50min
+
+\- Hice: cree la excepción InicialInsuficienteException y la interfaz IFinanciable, hice que Motocicleta la implemente y programe al monto financiado y la cuota Mensual con las reglas del negocio (inicial mínima, plazo máximo e interés simple).
+
+\- Problema: Error CS0535 por no implementar la interfaz, y variables con nombres distintos en el calculo de la cuota.
+
+\- Cómo lo resolvi: Escribi los dos métodos con los mismo nombres de la interfaz y corregi los nombres de las variables.
+
+\- Commit: Reglas de financiamieto en motocicleta
 
 
 
