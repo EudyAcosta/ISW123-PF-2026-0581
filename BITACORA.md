@@ -82,3 +82,17 @@
 
 
 
+
+
+
+
+\## 2026-12-06 · 27 min
+
+\- Hice: hice que Motocicleta implemente IComparable<Motocicleta> con el método CompareTo, para ordenar las motos por precio con Sort().
+
+\- Problema: al agregar la interfaz salió el error CS0535 porque todavía no existía el método CompareTo.
+
+\- Cómo lo resolví: escribí CompareTo comparando los precios y probé el orden con una lista de tres motos.
+
+\- Commit: "Motocicleta implementa IComparable"
+

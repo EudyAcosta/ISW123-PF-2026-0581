@@ -2,7 +2,7 @@
 
 namespace DealerMotos.Modelos;
 
-    public abstract class Motocicleta : IFinanciable
+    public abstract class Motocicleta : IFinanciable, IComparable <Motocicleta>
 {
 
     private const decimal PorcentajeInicialMinimo = 0.20m;
@@ -60,6 +60,13 @@ namespace DealerMotos.Modelos;
         decimal total = montoFinanciado + interes;
 
         return total / meses;
+    }
+
+    public int CompareTo(Motocicleta? otra)
+    {
+        if (otra is null)
+            return 1;
+        return Precio.CompareTo(otra.Precio);
     }
 
     public abstract string Describir();
