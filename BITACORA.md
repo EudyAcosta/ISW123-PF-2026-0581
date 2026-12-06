@@ -111,4 +111,11 @@
 - Commit: Repositorio genérico.
 
 
+## 2026-12-06 · 35 min
+- Hice: creé la clase Inventario, que usa Repositorio<Motocicleta> por dentro e implementa IEnumerable<Motocicleta>. Agregué BuscarPorTexto (con lambda y mi método de extensión) y ObtenerOrdenadasPorPrecio (con Sort e IComparable).
+- Problema: usé un campo _repositorio sin haberlo declarado y me salió el error CS0103.
+- Cómo lo resolví: declaré el campo y lo creé en el constructor.
+- Commit: Inventario con IEnumerable.
+
+
 
