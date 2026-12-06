@@ -1,84 +1,12 @@
-\## 2026-12-01
+## 2026-12-01
 
-\- Hice: creé el repositorio ISW123-PF-2026-0581 en GitHub, lo cloné en Visual Studio y creé el proyecto Windows Forms DealerMotos. Agregué las carpetas Modelos, Servicios y Utilidades y el archivo BITACORA.md.
+- Hice: creé el repositorio ISW123-PF-2026-0581 en GitHub, lo cloné en Visual Studio y creé el proyecto Windows Forms DealerMotos. Agregué las carpetas Modelos, Servicios y Utilidades y el archivo BITACORA.md.
 
-\- Problema: al principio las carpetas quedaron en la raíz del repo, fuera del proyecto, y una tenía mal escrito el nombre (Servcios).
+- Problema: al principio las carpetas quedaron en la raíz del repo, fuera del proyecto, y una tenía mal escrito el nombre (Servcios).
 
-\- Cómo lo resolví: borré las carpetas sueltas, creé el proyecto dentro del repo y las agregué de nuevo desde el Explorador de soluciones, con el nombre corregido.
+- Cómo lo resolví: borré las carpetas sueltas, creé el proyecto dentro del repo y las agregué de nuevo desde el Explorador de soluciones, con el nombre corregido.
 
-\- Commit: "Estructura inicial del proyecto"
-
-
-
-
-
-
-
-\## 2026-12-01 · duración 35 min
-
-\- Hice: aquí cree la clase base que en nuestro caso es la clase "Motocicleta" y el enum requerido llamado EstadoMoto.
-
-\- Problema: el constructor tenía un punto y coma que no correspondía, usé un valor del enum que no existía (Nuevo) y el archivo del enum no estaba guardado.
-
-\- Cómo lo resolví: quité el punto y coma y escribí el cuerpo del constructor, cambié a EstadoMoto.Disponible y guardé el archivo.
-
-\- Commit: "Clase base Motocicleta y enum EstadoMoto".
-
-
-
-
-
-\## 2026-12-01 · duración 20 min
-
-\- Hice: cree la clase moto, hija de la clase motocicleta la cual por ende hereda marca, modelo y precio, pero en este caso le agregue el cilindraje.
-
-\- Problema: solo habia creado la clase sin un metodo que la describiera.
-
-\- Cómo lo resolví: cree el metodo Describir()  cerre la clase moto.
-
-\- Commit: "Clase Moto con cilindraje"
-
-
-
-
-
-\## 2026-12-01 · duración 20 min
-
-\- Hice: cree otra clase hija llamada pasola, que hereda de motocicleta, fue básicamente la misma estructura que la de la clase moto.
-
-\- Problema: ninguno.
-
-\- Cómo lo resolví: ninguno.
-
-\- Commit: se creo clase pasola.
-
-
-
-
-
-\## 2026-12-06 · duración 17min
-
-\- Hice: cree la interfaz IFinanciable agregando dos métodos "CalcularMontoFinanciado" y "CalculatCuotaMensual"
-
-\- Problema: ninguno.
-
-\- Cómo lo resolvi: ninguno.
-
-\- Commit: se creo interfaz IFinanciable.
-
-
-
-
-
-\## 2026-12-06 · duración 50min
-
-\- Hice: cree la excepción InicialInsuficienteException y la interfaz IFinanciable, hice que Motocicleta la implemente y programe al monto financiado y la cuota Mensual con las reglas del negocio (inicial mínima, plazo máximo e interés simple).
-
-\- Problema: Error CS0535 por no implementar la interfaz, y variables con nombres distintos en el calculo de la cuota.
-
-\- Cómo lo resolvi: Escribi los dos métodos con los mismo nombres de la interfaz y corregi los nombres de las variables.
-
-\- Commit: Reglas de financiamieto en motocicleta
+- Commit: "Estructura inicial del proyecto"
 
 
 
@@ -86,13 +14,92 @@
 
 
 
-\## 2026-12-06 · 27 min
+## 2026-12-01 · duración 35 min
 
-\- Hice: hice que Motocicleta implemente IComparable<Motocicleta> con el método CompareTo, para ordenar las motos por precio con Sort().
+- Hice: aquí cree la clase base que en nuestro caso es la clase "Motocicleta" y el enum requerido llamado EstadoMoto.
 
-\- Problema: al agregar la interfaz salió el error CS0535 porque todavía no existía el método CompareTo.
+- Problema: el constructor tenía un punto y coma que no correspondía, usé un valor del enum que no existía (Nuevo) y el archivo del enum no estaba guardado.
 
-\- Cómo lo resolví: escribí CompareTo comparando los precios y probé el orden con una lista de tres motos.
+- Cómo lo resolví: quité el punto y coma y escribí el cuerpo del constructor, cambié a EstadoMoto.Disponible y guardé el archivo.
 
-\- Commit: "Motocicleta implementa IComparable"
+- Commit: "Clase base Motocicleta y enum EstadoMoto".
+
+
+
+
+
+## 2026-12-01 · duración 20 min
+
+- Hice: cree la clase moto, hija de la clase motocicleta la cual por ende hereda marca, modelo y precio, pero en este caso le agregue el cilindraje.
+
+- Problema: solo habia creado la clase sin un metodo que la describiera.
+
+- Cómo lo resolví: cree el metodo Describir()  cerre la clase moto.
+
+- Commit: "Clase Moto con cilindraje"
+
+
+
+
+
+## 2026-12-01 · duración 20 min
+
+- Hice: cree otra clase hija llamada pasola, que hereda de motocicleta, fue básicamente la misma estructura que la de la clase moto.
+
+- Problema: ninguno.
+
+- Cómo lo resolví: ninguno.
+
+- Commit: se creo clase pasola.
+
+
+
+
+
+## 2026-12-06 · duración 17min
+
+- Hice: cree la interfaz IFinanciable agregando dos métodos "CalcularMontoFinanciado" y "CalculatCuotaMensual"
+
+- Problema: ninguno.
+
+- Cómo lo resolvi: ninguno.
+
+- Commit: se creo interfaz IFinanciable.
+
+
+
+
+
+## 2026-12-06 · duración 50min
+
+- Hice: cree la excepción InicialInsuficienteException y la interfaz IFinanciable, hice que Motocicleta la implemente y programe al monto financiado y la cuota Mensual con las reglas del negocio (inicial mínima, plazo máximo e interés simple).
+
+- Problema: Error CS0535 por no implementar la interfaz, y variables con nombres distintos en el calculo de la cuota.
+
+- Cómo lo resolvi: Escribi los dos métodos con los mismo nombres de la interfaz y corregi los nombres de las variables.
+
+- Commit: Reglas de financiamieto en motocicleta
+
+
+
+
+
+
+
+## 2026-12-06 · 27 min
+
+- Hice: hice que Motocicleta implemente IComparable<Motocicleta> con el método CompareTo, para ordenar las motos por precio con Sort().
+
+- Problema: al agregar la interfaz salió el error CS0535 porque todavía no existía el método CompareTo.
+
+- Cómo lo resolví: escribí CompareTo comparando los precios y probé el orden con una lista de tres motos.
+
+- Commit: "Motocicleta implementa IComparable"
+
+
+## 2026-12-06 · 21 min
+- Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier motor sin importar si tiene mayuscula.
+- Problema: ninguno
+- Cómo lo resolví: ninguno
+- Commit: "Record CuotaFinanciamiento y métodos de extensión"
 
