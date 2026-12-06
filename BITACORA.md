@@ -78,10 +78,7 @@
 
 - Cómo lo resolvi: Escribi los dos métodos con los mismo nombres de la interfaz y corregi los nombres de las variables.
 
-- Commit: Reglas de financiamieto en motocicleta
-
-
-
+- Commit: Reglas de financiamieto en motocicleta.
 
 
 
@@ -94,12 +91,24 @@
 
 - Cómo lo resolví: escribí CompareTo comparando los precios y probé el orden con una lista de tres motos.
 
-- Commit: "Motocicleta implementa IComparable"
+- Commit: Motocicleta implementa IComparable.
+
+
 
 
 ## 2026-12-06 · 21 min
 - Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier motor sin importar si tiene mayuscula.
-- Problema: ninguno
-- Cómo lo resolví: ninguno
-- Commit: "Record CuotaFinanciamiento y métodos de extensión"
+- Problema: ninguno.
+- Cómo lo resolví: ninguno.
+- Commit: Record CuotaFinanciamiento y métodos de extensión.
+
+
+
+## 2026-12-06 · 30 min
+- Hice: creé la clase genérica Repositorio<T> con los métodos Agregar, Eliminar, ObtenerTodos y Buscar, que recibe una condición con Func<T, bool>.
+- Problema: al principio los métodos solo tenían la firma terminada en punto y coma, sin cuerpo.
+- Cómo lo resolví: les puse llaves y escribí la instrucción de cada uno.
+- Commit: Repositorio genérico.
+
+
 
