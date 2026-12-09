@@ -22,7 +22,7 @@
 
 - Cómo lo resolví: quité el punto y coma y escribí el cuerpo del constructor, cambié a EstadoMoto.Disponible y guardé el archivo.
 
-- Commit: "Clase base Motocicleta y enum EstadoMoto".
+- Commit: "se creo la clase Motocicleta y Enum EstadoMoto".
 
 
 
@@ -36,7 +36,7 @@
 
 - Cómo lo resolví: cree el metodo Describir()  cerre la clase moto.
 
-- Commit: "Clase Moto con cilindraje"
+- Commit: "cree clase Moto con cilindraje"
 
 
 
@@ -58,7 +58,7 @@
 
 ## 2026-12-06 · duración 17min
 
-- Hice: cree la interfaz IFinanciable agregando dos métodos "CalcularMontoFinanciado" y "CalculatCuotaMensual"
+- Hice: cree la interfaz IFinanciable agregando dos métodos "CalcularMontoFinanciado" y "CalcularCuotaMensual"
 
 - Problema: ninguno.
 
@@ -78,7 +78,7 @@
 
 - Cómo lo resolvi: Escribi los dos métodos con los mismo nombres de la interfaz y corregi los nombres de las variables.
 
-- Commit: Reglas de financiamieto en motocicleta.
+- Commit: Reglas de financiamiento en motocicleta.
 
 
 
@@ -99,7 +99,7 @@
 
 
 ## 2026-12-06 · 21 min
-- Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier motor sin importar si tiene mayuscula.
+- Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier moto sin importar si tiene mayuscula.
 
 - Problema: ninguno.
 
@@ -118,7 +118,7 @@
 
 - Cómo lo resolví: les puse llaves y escribí la instrucción de cada uno.
 
-- Commit: Repositorio genérico.
+- Commit: Repositorio generico.
 
 
 
