@@ -162,3 +162,17 @@
 
 
 
+
+## 2026-12-08 · 30 min
+- Hice: cree una clase estatica clasificador con dos expresiones switch, una me sirve para clasificar las motos según su precio (económica, gama media y premium)
+y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si esta en vente, Apartada por un cliente o vendida.
+
+- Problema: salió la advertencia CS8524 porque el switch del enum no era "exhaustivo".
+
+- Cómo lo resolví: agregué esta rayita (_) para cubrir cualquier otro valor.
+
+- Commit: "Clasificador con expresión switch"
+
+
+
+
