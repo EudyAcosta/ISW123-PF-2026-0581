@@ -201,3 +201,12 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 
 
+## 2026-12-09 · 40 min
+- Hice: creé GeneradorCuotas, un método async que genera la tabla de cuotas con IProgress para el avance y CancellationToken para cancelar.
+- Problema: ninguno.
+- Cómo lo resolví: ninguno.
+- Commit: Generador de cuotas con async y cancelación
+
+
+
+
