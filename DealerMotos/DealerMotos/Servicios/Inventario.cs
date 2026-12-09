@@ -28,6 +28,26 @@ public class Inventario : IEnumerable<Motocicleta>
         return copia;
     }
 
+    public Dictionary<string, int> ContarPorMarca()
+    {
+        var conteo = new Dictionary<string, int>();
+
+        foreach (var moto in this)
+        {
+            if (conteo.ContainsKey(moto.Marca))
+            {
+                conteo[moto.Marca]++;
+            }
+            else
+            {
+                conteo[moto.Marca] = 1;
+            }
+
+        }
+
+        return conteo;
+    }
+
     public IEnumerator<Motocicleta> GetEnumerator()
     {
         return _repositorio.ObtenerTodos().GetEnumerator(); 

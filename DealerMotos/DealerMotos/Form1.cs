@@ -1,6 +1,4 @@
-using DealerMotos.Modelos;
-using DealerMotos.Servicios;
-using DealerMotos.Utilidades;
+
 
 namespace DealerMotos
 {
@@ -13,7 +11,7 @@ namespace DealerMotos
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            
+           
 
 
         }

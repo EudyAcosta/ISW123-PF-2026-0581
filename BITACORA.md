@@ -144,7 +144,7 @@
 
 - Cómo lo resolví: usé moto.Estado y moto.Precio, y declaré decimal total antes del if del descuento.
 
-- Commit: "Servicio de ventas con evento StockBajo"
+- Commit: Servicio de ventas con evento StockBajo
 
 
 
@@ -157,7 +157,7 @@
 
 - Cómo lo resolví: moví el return fuera del ciclo y escribí Formatear como un método aparte.
 
-- Commit: "Atributo Columna con reflection y reporte"
+- Commit: Atributo Columna con reflection y reporte
 
 
 
@@ -171,7 +171,20 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 - Cómo lo resolví: agregué esta rayita (_) para cubrir cualquier otro valor.
 
-- Commit: "Clasificador con expresión switch"
+- Commit: Clasificador con expresión switch
+
+
+
+
+
+## 2026-12-08 · 50 min
+- Hice: agregué ContarPorMarca() en Inventario con un Dictionary<string, int> y un resumen por marca en el reporte. También mostré la clasificación por precio de cada moto.
+
+- Problema: la linea del foreach de las motos las repetí dos veces y salieron los errores CS0136 y CS0161.
+
+- Cómo lo resolví: borré el foreach duplicado y su llave, y dejé un solo ciclo para las descripciones.
+
+- Commit: Dictionary para contar motos por marca
 
 
 

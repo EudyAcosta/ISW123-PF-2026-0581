@@ -2,7 +2,7 @@
 using System.Reflection;
 using System.Text;
 using DealerMotos.Modelos;
-using DealerMotos.Utilidades;
+
 
 namespace DealerMotos.Utilidades;
 
@@ -16,9 +16,10 @@ public static class GeneradorReportes
         sb.AppendLine();
 
 
+
         foreach (var moto in motos)
         {
-            sb.AppendLine(moto.Describir());
+            sb.AppendLine($"{moto.Describir()} ({Clasificador.ClasificarPorPrecio(moto.Precio)})");
 
             foreach (PropertyInfo prop in moto.GetType().GetProperties())
             {
@@ -33,9 +34,23 @@ public static class GeneradorReportes
 
         }
 
+        var conteo = new Dictionary<string, int>();
+        foreach (var moto in motos)
+        {
+            if (conteo.ContainsKey(moto.Marca))
+                conteo[moto.Marca]++;
+            else
+                conteo[moto.Marca] = 1;
+        }
+
+        sb.AppendLine("RESUMEN POR MARCA");
+        foreach (KeyValuePair<string, int> par in conteo)
+            sb.AppendLine($"  {par.Key}: {par.Value}");
+
         return sb.ToString();
     }
-    
+
+
     private static string Formatear(object? valor)
     {
         if (valor is decimal d) return d.ARd();
