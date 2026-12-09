@@ -1,7 +1,9 @@
-﻿namespace DealerMotos.Modelos;
+﻿using DealerMotos.Utilidades;
+namespace DealerMotos.Modelos;
 
 public class Pasola : Motocicleta
 {
+    [Columna("Baul (L)")]   
     public int CapacidadBaul { get; set; }
 
     public Pasola(string marca, string modelo, decimal precio, int capacidadBaul)

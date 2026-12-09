@@ -83,6 +83,7 @@
 
 
 
+
 ## 2026-12-06 · 27 min
 
 - Hice: hice que Motocicleta implemente IComparable<Motocicleta> con el método CompareTo, para ordenar las motos por precio con Sort().
@@ -96,26 +97,68 @@
 
 
 
+
 ## 2026-12-06 · 21 min
 - Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier motor sin importar si tiene mayuscula.
+
 - Problema: ninguno.
+
 - Cómo lo resolví: ninguno.
+
 - Commit: Record CuotaFinanciamiento y métodos de extensión.
+
+
 
 
 
 ## 2026-12-06 · 30 min
 - Hice: creé la clase genérica Repositorio<T> con los métodos Agregar, Eliminar, ObtenerTodos y Buscar, que recibe una condición con Func<T, bool>.
+
 - Problema: al principio los métodos solo tenían la firma terminada en punto y coma, sin cuerpo.
+
 - Cómo lo resolví: les puse llaves y escribí la instrucción de cada uno.
+
 - Commit: Repositorio genérico.
+
+
+
 
 
 ## 2026-12-06 · 35 min
 - Hice: creé la clase Inventario, que usa Repositorio<Motocicleta> por dentro e implementa IEnumerable<Motocicleta>. Agregué BuscarPorTexto (con lambda y mi método de extensión) y ObtenerOrdenadasPorPrecio (con Sort e IComparable).
+
 - Problema: usé un campo _repositorio sin haberlo declarado y me salió el error CS0103.
+
 - Cómo lo resolví: declaré el campo y lo creé en el constructor.
+
 - Commit: Inventario con IEnumerable.
+
+
+
+
+
+## 2026-12-07 · 1 h
+- Hice: creé el enum TipoPago, la clase StockBajoEventArgs y el servicio ServicioVentas con el método Vender. Aplique las reglas de que solo se vende una moto disponible, descuento del 5% por pago de contado, cambio de estado a Vendida y evento StockBajo cuando quedan menos de 3 motos disponibles.
+
+- Problema: usé el nombre de la clase (Motocicleta.Estado) en lugar del parámetro moto, y la variable total no estaba declarada.
+
+- Cómo lo resolví: usé moto.Estado y moto.Precio, y declaré decimal total antes del if del descuento.
+
+- Commit: "Servicio de ventas con evento StockBajo"
+
+
+
+
+
+## 2026-12-08 · 1 h
+- Hice: creé el atributo ColumnaAttribute, lo puse en las propiedades de Motocicleta, Moto y Pasola, y armé GeneradorReportes, que lee los atributos con reflection y construye el reporte con StringBuilder y formato es-DO.
+
+- Problema: me salieron errores porque el return estaba dentro del foreach y me faltaba crear el método Formatear.
+
+- Cómo lo resolví: moví el return fuera del ciclo y escribí Formatear como un método aparte.
+
+- Commit: "Atributo Columna con reflection y reporte"
+
 
 
 

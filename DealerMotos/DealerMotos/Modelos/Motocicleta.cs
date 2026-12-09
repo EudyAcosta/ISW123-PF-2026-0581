@@ -1,4 +1,5 @@
 ﻿using System.Numerics;
+using DealerMotos.Utilidades;
 
 namespace DealerMotos.Modelos;
 
@@ -11,11 +12,14 @@ namespace DealerMotos.Modelos;
 
     private decimal _precio;
 
+       [Columna("Marca")]
         public string Marca { get; set; }
+        [Columna("Modelo")]
         public string Modelo { get; set; }
+        [Columna("Estado")] 
         public EstadoMoto Estado { get; set; }
 
-
+         [Columna("Precio")]
         public decimal Precio
         {
             get { return _precio; }

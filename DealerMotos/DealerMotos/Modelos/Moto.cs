@@ -1,7 +1,10 @@
-﻿    namespace DealerMotos.Modelos;
+﻿using DealerMotos.Utilidades;    
+namespace DealerMotos.Modelos;
+
 
     public class Moto : Motocicleta
     {
+    [Columna("Cilindraje")]
         public int Cilindraje { get; set; }
 
         public Moto(string marca, string modelo, decimal precio, int cilindraje)
