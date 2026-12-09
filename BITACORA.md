@@ -189,3 +189,15 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 
 
+## 2026-12-08 · 25 min
+- Hice: creé la clase RegistroAvisos, que se suscribe al evento StockBajo y guarda los avisos. Es el segundo suscriptor del evento.
+
+- Problema: ninguno.
+
+- Cómo lo resolví: ninguno.
+
+- Commit: Registro de avisos como segundo suscriptor
+
+
+
+
