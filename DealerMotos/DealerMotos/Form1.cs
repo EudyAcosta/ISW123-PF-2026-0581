@@ -54,6 +54,7 @@ namespace DealerMotos
         private void CargarDisponibles()
         {
             cmbMotos.DataSource = _inventario.Where(m => m.Estado == EstadoMoto.Disponible).ToList();
+            cmbMotosFin.DataSource = _inventario.Where(m => m.Estado == EstadoMoto.Disponible).ToList();
         }
 
         private void btnVender_Click(object sender, EventArgs e)
@@ -80,6 +81,62 @@ namespace DealerMotos
 
 
             }
+        }
+
+        private CancellationTokenSource? _cts;
+        private async void btnGenerar_Click(object sener, EventArgs e)
+        {
+            if (cmbMotosFin.SelectedItem is not Motocicleta moto)
+            {
+                MessageBox.Show("Seleccione una moto.");
+                return;
+            }
+
+            _cts = new CancellationTokenSource();
+            btnGenerar.Enabled = false;
+            btnCancelar.Enabled = true;
+            pbCuotas.Value = 0;
+
+            var progreso = new Progress<int>(p => pbCuotas.Value = p);
+
+            try
+            {
+                var cuotas = await GeneradorCuotas.GenerarAsync(moto, nudInicial.Value, (int)nudMeses.Value, progreso, _cts.Token);
+                dgvCuotas.DataSource = cuotas;
+                lblCuota.Text = $"Cutoa mensual: {cuotas[0].Monto.ARd()}";
+
+            }
+
+            catch (InicialInsuficienteException ex)
+            {
+                MessageBox.Show(ex.Message, "Inicial insuficiente");
+            }
+            catch (ArgumentOutOfRangeException ex)
+            {
+                MessageBox.Show(ex.Message.Split(" (Parameter")[0], "Dato inválido");
+            }
+            catch (OperationCanceledException)
+            {
+                lblCuota.Text = "Operación cancelada.";
+            }
+            finally
+            {
+                btnGenerar.Enabled = true;
+                btnCancelar.Enabled = false;
+                _cts.Dispose();
+            }
+        }
+
+        private void btnCancelar_Click(object sender, EventArgs e)
+        {
+            _cts?.Cancel();
+
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -237,3 +237,16 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 
 
+
+## 2026-12-10 · duración 50 min
+- Hice: armé la pantalla de Financiamiento con selección de moto, inicial, meses, barra de progreso y botones Generar y Cancelar. Genera la tabla de cuotas con el método async y maneja los errores con try y catch.
+
+- Problema: salieron errores porque el nombre del control nudInicial no coincidía con el del diseñador, y el programa seguía abierto y bloqueaba la compilación (MSB3027).
+
+- Cómo lo resolví: corregí el nombre del control y cerré el programa antes de volver a compilar.
+
+- Commit: Pantalla de financiamiento con async y cancelación.
+
+
+
+

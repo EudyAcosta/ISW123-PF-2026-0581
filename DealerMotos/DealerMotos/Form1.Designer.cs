@@ -35,6 +35,9 @@
             txtBuscar = new TextBox();
             lblBuscar = new Label();
             tabPage2 = new TabPage();
+            label3 = new Label();
+            label2 = new Label();
+            label1 = new Label();
             statusStrip1 = new StatusStrip();
             lblAviso = new ToolStripStatusLabel();
             lblTotal = new Label();
@@ -42,15 +45,27 @@
             cmbPago = new ComboBox();
             cmbMotos = new ComboBox();
             tabPage3 = new TabPage();
+            label6 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            dgvCuotas = new DataGridView();
+            lblCuota = new Label();
+            pbCuotas = new ProgressBar();
+            btnCancelar = new Button();
+            btnGenerar = new Button();
+            nudMeses = new NumericUpDown();
+            nudInicial = new NumericUpDown();
+            cmbMotosFin = new ComboBox();
             tabPage4 = new TabPage();
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dvgMotos).BeginInit();
             tabPage2.SuspendLayout();
             statusStrip1.SuspendLayout();
+            tabPage3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvCuotas).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudMeses).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudInicial).BeginInit();
             SuspendLayout();
             // 
             // tabControl1
@@ -140,6 +155,34 @@
             tabPage2.Text = "Ventas";
             tabPage2.UseVisualStyleBackColor = true;
             // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Black", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(30, 20);
+            label3.Name = "label3";
+            label3.Size = new Size(164, 28);
+            label3.TabIndex = 7;
+            label3.Text = "Registrar venta";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(30, 130);
+            label2.Name = "label2";
+            label2.Size = new Size(123, 25);
+            label2.TabIndex = 6;
+            label2.Text = "Tipo de pago:";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(30, 80);
+            label1.Name = "label1";
+            label1.Size = new Size(60, 25);
+            label1.TabIndex = 5;
+            label1.Text = "Moto:";
+            // 
             // statusStrip1
             // 
             statusStrip1.ImageScalingSize = new Size(24, 24);
@@ -196,12 +239,133 @@
             // 
             // tabPage3
             // 
+            tabPage3.Controls.Add(label6);
+            tabPage3.Controls.Add(label5);
+            tabPage3.Controls.Add(label4);
+            tabPage3.Controls.Add(dgvCuotas);
+            tabPage3.Controls.Add(lblCuota);
+            tabPage3.Controls.Add(pbCuotas);
+            tabPage3.Controls.Add(btnCancelar);
+            tabPage3.Controls.Add(btnGenerar);
+            tabPage3.Controls.Add(nudMeses);
+            tabPage3.Controls.Add(nudInicial);
+            tabPage3.Controls.Add(cmbMotosFin);
             tabPage3.Location = new Point(4, 34);
             tabPage3.Name = "tabPage3";
             tabPage3.Size = new Size(970, 506);
             tabPage3.TabIndex = 2;
             tabPage3.Text = "Financiamiento";
             tabPage3.UseVisualStyleBackColor = true;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(30, 165);
+            label6.Name = "label6";
+            label6.Size = new Size(66, 25);
+            label6.TabIndex = 10;
+            label6.Text = "Meses:";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(30, 115);
+            label5.Name = "label5";
+            label5.Size = new Size(109, 25);
+            label5.TabIndex = 9;
+            label5.Text = "Inicial (RD$):";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(30, 67);
+            label4.Name = "label4";
+            label4.Size = new Size(65, 25);
+            label4.TabIndex = 8;
+            label4.Text = "Moto: ";
+            label4.Click += label4_Click;
+            // 
+            // dgvCuotas
+            // 
+            dgvCuotas.AllowUserToAddRows = false;
+            dgvCuotas.AllowUserToDeleteRows = false;
+            dgvCuotas.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right;
+            dgvCuotas.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvCuotas.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllHeaders;
+            dgvCuotas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvCuotas.Location = new Point(650, 76);
+            dgvCuotas.Name = "dgvCuotas";
+            dgvCuotas.ReadOnly = true;
+            dgvCuotas.RowHeadersWidth = 62;
+            dgvCuotas.Size = new Size(290, 400);
+            dgvCuotas.TabIndex = 7;
+            // 
+            // lblCuota
+            // 
+            lblCuota.AutoSize = true;
+            lblCuota.Font = new Font("Segoe UI Black", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCuota.Location = new Point(30, 335);
+            lblCuota.Name = "lblCuota";
+            lblCuota.Size = new Size(242, 38);
+            lblCuota.TabIndex = 6;
+            lblCuota.Text = "Cuota mensual: ";
+            // 
+            // pbCuotas
+            // 
+            pbCuotas.Location = new Point(30, 295);
+            pbCuotas.Name = "pbCuotas";
+            pbCuotas.Size = new Size(590, 25);
+            pbCuotas.TabIndex = 5;
+            // 
+            // btnCancelar
+            // 
+            btnCancelar.Enabled = false;
+            btnCancelar.Location = new Point(370, 230);
+            btnCancelar.Name = "btnCancelar";
+            btnCancelar.Size = new Size(150, 45);
+            btnCancelar.TabIndex = 4;
+            btnCancelar.Text = "Cancelar";
+            btnCancelar.UseVisualStyleBackColor = true;
+            btnCancelar.Click += btnCancelar_Click;
+            // 
+            // btnGenerar
+            // 
+            btnGenerar.Location = new Point(200, 230);
+            btnGenerar.Name = "btnGenerar";
+            btnGenerar.Size = new Size(150, 45);
+            btnGenerar.TabIndex = 3;
+            btnGenerar.Text = "Generar cuotas";
+            btnGenerar.UseVisualStyleBackColor = true;
+            btnGenerar.Click += btnGenerar_Click;
+            // 
+            // nudMeses
+            // 
+            nudMeses.Location = new Point(200, 159);
+            nudMeses.Maximum = new decimal(new int[] { 60, 0, 0, 0 });
+            nudMeses.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudMeses.Name = "nudMeses";
+            nudMeses.Size = new Size(120, 31);
+            nudMeses.TabIndex = 2;
+            nudMeses.Value = new decimal(new int[] { 12, 0, 0, 0 });
+            // 
+            // nudInicial
+            // 
+            nudInicial.Increment = new decimal(new int[] { 1000, 0, 0, 0 });
+            nudInicial.Location = new Point(200, 109);
+            nudInicial.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
+            nudInicial.Name = "nudInicial";
+            nudInicial.Size = new Size(220, 31);
+            nudInicial.TabIndex = 1;
+            nudInicial.ThousandsSeparator = true;
+            // 
+            // cmbMotosFin
+            // 
+            cmbMotosFin.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbMotosFin.FormattingEnabled = true;
+            cmbMotosFin.Location = new Point(200, 59);
+            cmbMotosFin.Name = "cmbMotosFin";
+            cmbMotosFin.Size = new Size(420, 33);
+            cmbMotosFin.TabIndex = 0;
             // 
             // tabPage4
             // 
@@ -211,34 +375,6 @@
             tabPage4.TabIndex = 3;
             tabPage4.Text = "Reportes";
             tabPage4.UseVisualStyleBackColor = true;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(30, 80);
-            label1.Name = "label1";
-            label1.Size = new Size(60, 25);
-            label1.TabIndex = 5;
-            label1.Text = "Moto:";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(30, 130);
-            label2.Name = "label2";
-            label2.Size = new Size(123, 25);
-            label2.TabIndex = 6;
-            label2.Text = "Tipo de pago:";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI Black", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(30, 20);
-            label3.Name = "label3";
-            label3.Size = new Size(164, 28);
-            label3.TabIndex = 7;
-            label3.Text = "Registrar venta";
             // 
             // Form1
             // 
@@ -258,6 +394,11 @@
             tabPage2.PerformLayout();
             statusStrip1.ResumeLayout(false);
             statusStrip1.PerformLayout();
+            tabPage3.ResumeLayout(false);
+            tabPage3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvCuotas).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudMeses).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudInicial).EndInit();
             ResumeLayout(false);
         }
 
@@ -281,5 +422,16 @@
         private Label label3;
         private Label label2;
         private Label label1;
+        private DataGridView dgvCuotas;
+        private Label lblCuota;
+        private ProgressBar pbCuotas;
+        private Button btnCancelar;
+        private Button btnGenerar;
+        private NumericUpDown nudMeses;
+        private NumericUpDown nudInicial;
+        private ComboBox cmbMotosFin;
+        private Label label4;
+        private Label label6;
+        private Label label5;
     }
 }
