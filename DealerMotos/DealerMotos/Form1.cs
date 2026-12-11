@@ -21,6 +21,11 @@ namespace DealerMotos
             _ventas = new ServicioVentas(_inventario);
             _registro.Suscribir(_ventas);
             DatosEjemplo.Cargar(_inventario);
+
+            cmbPago.DataSource = Enum.GetValues(typeof(TipoPago));
+            _ventas.StockBajo += (s, e) => lblAviso.Text = $"Stock bajo: quedan {e.Disponibles}";
+            CargarDisponibles();
+
             MostrarMotos(_inventario);
         }
 
@@ -44,6 +49,37 @@ namespace DealerMotos
         private void btnOrdenar_Click(object sender, EventArgs e)
         {
             MostrarMotos(_inventario.ObtenerOrdenadasPorPrecio());
+        }
+
+        private void CargarDisponibles()
+        {
+            cmbMotos.DataSource = _inventario.Where(m => m.Estado == EstadoMoto.Disponible).ToList();
+        }
+
+        private void btnVender_Click(object sender, EventArgs e)
+        {
+            if (cmbMotos.SelectedItem is not Motocicleta moto)
+            {
+                MessageBox.Show("Seleccione una moto.");
+                return;
+
+
+            }
+            var tipo = (TipoPago)cmbPago.SelectedItem!;
+
+            try
+            {
+                decimal total = _ventas.Vender(moto, tipo);
+                lblTotal.Text = $"Total: {total.ARd()}";
+                CargarDisponibles(); MostrarMotos(_inventario);
+            }
+
+            catch (InvalidOperationException ex)
+            {
+                MessageBox.Show(ex.Message, "No se pudo vender");
+
+
+            }
         }
     }
 }

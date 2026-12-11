@@ -35,11 +35,22 @@
             txtBuscar = new TextBox();
             lblBuscar = new Label();
             tabPage2 = new TabPage();
+            statusStrip1 = new StatusStrip();
+            lblAviso = new ToolStripStatusLabel();
+            lblTotal = new Label();
+            btnVender = new Button();
+            cmbPago = new ComboBox();
+            cmbMotos = new ComboBox();
             tabPage3 = new TabPage();
             tabPage4 = new TabPage();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dvgMotos).BeginInit();
+            tabPage2.SuspendLayout();
+            statusStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // tabControl1
@@ -113,6 +124,14 @@
             // 
             // tabPage2
             // 
+            tabPage2.Controls.Add(label3);
+            tabPage2.Controls.Add(label2);
+            tabPage2.Controls.Add(label1);
+            tabPage2.Controls.Add(statusStrip1);
+            tabPage2.Controls.Add(lblTotal);
+            tabPage2.Controls.Add(btnVender);
+            tabPage2.Controls.Add(cmbPago);
+            tabPage2.Controls.Add(cmbMotos);
             tabPage2.Location = new Point(4, 34);
             tabPage2.Name = "tabPage2";
             tabPage2.Padding = new Padding(3);
@@ -120,6 +139,60 @@
             tabPage2.TabIndex = 1;
             tabPage2.Text = "Ventas";
             tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // statusStrip1
+            // 
+            statusStrip1.ImageScalingSize = new Size(24, 24);
+            statusStrip1.Items.AddRange(new ToolStripItem[] { lblAviso });
+            statusStrip1.Location = new Point(3, 471);
+            statusStrip1.Name = "statusStrip1";
+            statusStrip1.Size = new Size(964, 32);
+            statusStrip1.TabIndex = 4;
+            statusStrip1.Text = "statusStrip1";
+            // 
+            // lblAviso
+            // 
+            lblAviso.Name = "lblAviso";
+            lblAviso.Size = new Size(49, 25);
+            lblAviso.Text = "Listo";
+            // 
+            // lblTotal
+            // 
+            lblTotal.AutoSize = true;
+            lblTotal.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblTotal.Location = new Point(160, 260);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(58, 28);
+            lblTotal.TabIndex = 3;
+            lblTotal.Text = "Total:";
+            // 
+            // btnVender
+            // 
+            btnVender.Location = new Point(160, 190);
+            btnVender.Name = "btnVender";
+            btnVender.Size = new Size(140, 45);
+            btnVender.TabIndex = 2;
+            btnVender.Text = "Vender";
+            btnVender.UseVisualStyleBackColor = true;
+            btnVender.Click += btnVender_Click;
+            // 
+            // cmbPago
+            // 
+            cmbPago.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbPago.FormattingEnabled = true;
+            cmbPago.Location = new Point(160, 126);
+            cmbPago.Name = "cmbPago";
+            cmbPago.Size = new Size(220, 33);
+            cmbPago.TabIndex = 1;
+            // 
+            // cmbMotos
+            // 
+            cmbMotos.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbMotos.FormattingEnabled = true;
+            cmbMotos.Location = new Point(160, 76);
+            cmbMotos.Name = "cmbMotos";
+            cmbMotos.Size = new Size(420, 33);
+            cmbMotos.TabIndex = 0;
             // 
             // tabPage3
             // 
@@ -139,6 +212,34 @@
             tabPage4.Text = "Reportes";
             tabPage4.UseVisualStyleBackColor = true;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(30, 80);
+            label1.Name = "label1";
+            label1.Size = new Size(60, 25);
+            label1.TabIndex = 5;
+            label1.Text = "Moto:";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(30, 130);
+            label2.Name = "label2";
+            label2.Size = new Size(123, 25);
+            label2.TabIndex = 6;
+            label2.Text = "Tipo de pago:";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Black", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(30, 20);
+            label3.Name = "label3";
+            label3.Size = new Size(164, 28);
+            label3.TabIndex = 7;
+            label3.Text = "Registrar venta";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -153,6 +254,10 @@
             tabPage1.ResumeLayout(false);
             tabPage1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dvgMotos).EndInit();
+            tabPage2.ResumeLayout(false);
+            tabPage2.PerformLayout();
+            statusStrip1.ResumeLayout(false);
+            statusStrip1.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -167,5 +272,14 @@
         private TextBox txtBuscar;
         private Label lblBuscar;
         private DataGridView dvgMotos;
+        private ComboBox cmbPago;
+        private ComboBox cmbMotos;
+        private StatusStrip statusStrip1;
+        private ToolStripStatusLabel lblAviso;
+        private Label lblTotal;
+        private Button btnVender;
+        private Label label3;
+        private Label label2;
+        private Label label1;
     }
 }

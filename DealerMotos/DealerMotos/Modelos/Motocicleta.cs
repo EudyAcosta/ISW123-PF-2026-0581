@@ -8,8 +8,10 @@ namespace DealerMotos.Modelos;
 
     private const decimal PorcentajeInicialMinimo = 0.20m;
     private const int PlazoMaximoMeses = 36;
-    private const decimal TasaAnual = 0.12m; 
+    private const decimal TasaAnual = 0.12m;
 
+    public override string ToString() => Describir();
+    
     private decimal _precio;
 
        [Columna("Marca")]

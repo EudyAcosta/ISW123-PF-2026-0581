@@ -84,7 +84,7 @@
 
 
 
-## 2026-12-06 · 27 min
+## 2026-12-06 · duración 27 min
 
 - Hice: hice que Motocicleta implemente IComparable<Motocicleta> con el método CompareTo, para ordenar las motos por precio con Sort().
 
@@ -98,7 +98,7 @@
 
 
 
-## 2026-12-06 · 21 min
+## 2026-12-06 · duración 21 min
 - Hice: creé el record CuotaFinanciamiento y la clase estática Extensiones con ARd() para formato de moneda dominicana y ContieneSinMayusculas() para poder buscar cualquier moto sin importar si tiene mayuscula.
 
 - Problema: ninguno.
@@ -111,7 +111,7 @@
 
 
 
-## 2026-12-06 · 30 min
+## 2026-12-06 · duración 30 min
 - Hice: creé la clase genérica Repositorio<T> con los métodos Agregar, Eliminar, ObtenerTodos y Buscar, que recibe una condición con Func<T, bool>.
 
 - Problema: al principio los métodos solo tenían la firma terminada en punto y coma, sin cuerpo.
@@ -124,7 +124,7 @@
 
 
 
-## 2026-12-06 · 35 min
+## 2026-12-06 · duración 35 min
 - Hice: creé la clase Inventario, que usa Repositorio<Motocicleta> por dentro e implementa IEnumerable<Motocicleta>. Agregué BuscarPorTexto (con lambda y mi método de extensión) y ObtenerOrdenadasPorPrecio (con Sort e IComparable).
 
 - Problema: usé un campo _repositorio sin haberlo declarado y me salió el error CS0103.
@@ -137,33 +137,33 @@
 
 
 
-## 2026-12-07 · 1 h
+## 2026-12-07 · duración 1 h
 - Hice: creé el enum TipoPago, la clase StockBajoEventArgs y el servicio ServicioVentas con el método Vender. Aplique las reglas de que solo se vende una moto disponible, descuento del 5% por pago de contado, cambio de estado a Vendida y evento StockBajo cuando quedan menos de 3 motos disponibles.
 
 - Problema: usé el nombre de la clase (Motocicleta.Estado) en lugar del parámetro moto, y la variable total no estaba declarada.
 
 - Cómo lo resolví: usé moto.Estado y moto.Precio, y declaré decimal total antes del if del descuento.
 
-- Commit: Servicio de ventas con evento StockBajo
+- Commit: Servicio de ventas con evento StockBajo.
 
 
 
 
 
-## 2026-12-08 · 1 h
+## 2026-12-08 · duración 1 h
 - Hice: creé el atributo ColumnaAttribute, lo puse en las propiedades de Motocicleta, Moto y Pasola, y armé GeneradorReportes, que lee los atributos con reflection y construye el reporte con StringBuilder y formato es-DO.
 
 - Problema: me salieron errores porque el return estaba dentro del foreach y me faltaba crear el método Formatear.
 
 - Cómo lo resolví: moví el return fuera del ciclo y escribí Formatear como un método aparte.
 
-- Commit: Atributo Columna con reflection y reporte
+- Commit: Atributo Columna con reflection y reporte.
 
 
 
 
 
-## 2026-12-08 · 30 min
+## 2026-12-08 · duración 30 min
 - Hice: cree una clase estatica clasificador con dos expresiones switch, una me sirve para clasificar las motos según su precio (económica, gama media y premium)
 y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si esta en vente, Apartada por un cliente o vendida.
 
@@ -171,41 +171,68 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 - Cómo lo resolví: agregué esta rayita (_) para cubrir cualquier otro valor.
 
-- Commit: Clasificador con expresión switch
+- Commit: Clasificador con expresión switch.
 
 
 
 
 
-## 2026-12-08 · 50 min
+## 2026-12-08 · duración 50 min
 - Hice: agregué ContarPorMarca() en Inventario con un Dictionary<string, int> y un resumen por marca en el reporte. También mostré la clasificación por precio de cada moto.
 
 - Problema: la linea del foreach de las motos las repetí dos veces y salieron los errores CS0136 y CS0161.
 
 - Cómo lo resolví: borré el foreach duplicado y su llave, y dejé un solo ciclo para las descripciones.
 
-- Commit: Dictionary para contar motos por marca
+- Commit: Dictionary para contar motos por marca.
 
 
 
 
-## 2026-12-08 · 25 min
+## 2026-12-08 · duración 25 min
 - Hice: creé la clase RegistroAvisos, que se suscribe al evento StockBajo y guarda los avisos. Es el segundo suscriptor del evento.
 
 - Problema: ninguno.
 
 - Cómo lo resolví: ninguno.
 
-- Commit: Registro de avisos como segundo suscriptor
+- Commit: Registro de avisos como segundo suscriptor.
 
 
 
 
-## 2026-12-09 · 40 min
+## 2026-12-09 · duración 40 min
 - Hice: creé GeneradorCuotas, un método async que genera la tabla de cuotas con IProgress para el avance y CancellationToken para cancelar.
+
 - Problema: ninguno.
+
 - Cómo lo resolví: ninguno.
-- Commit: Generador de cuotas con async y cancelación
+
+- Commit: Generador de cuotas con async y cancelación.
+
+
+
+
+## 2026-12-10 · duracion 47 min
+- Hice: armé la pantalla de Inventario en Form1 con una tabla, búsqueda y botón para ordenar por precio, y cargué motos de ejemplo con DatosEjemplo.
+
+- Problema: el diseñador quedó conectado a un método Form1_Load que ya no existía (error CS0103), y la búsqueda y el botón no respondían.
+
+- Cómo lo resolví: agregué el método Form1_Load vacío y conecté los eventos TextChanged y Click desde el panel de eventos de los controles.
+
+- Commit: Pantalla de inventario con búsqueda.
+
+
+
+
+## 2026-12-10 · duracion 30 min
+- Hice: armé la pantalla de Ventas con selección de moto y tipo de pago, el botón Vender con try/catch y el aviso de StockBajo en la barra de estado.
+
+- Problema: ninguno.
+
+- Cómo lo resolví: ninguno.
+
+- Commit: Pantalla de ventas con aviso de stock bajo.
 
 
 
