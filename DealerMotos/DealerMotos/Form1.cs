@@ -138,5 +138,10 @@ namespace DealerMotos
         {
 
         }
+
+        private void btnGenerarReporte_Click(object sender, EventArgs e)
+        {
+            txtReporte.Text = GeneradorReportes.Generar(_inventario);
+        }
     }
 }

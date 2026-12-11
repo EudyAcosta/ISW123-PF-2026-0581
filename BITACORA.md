@@ -250,3 +250,16 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 
 
+
+## 2026-12-11 · 40 min
+- Hice: armé la pantalla de Reportes con un botón que llama a GeneradorReportes y muestra el resultado en un cuadro de texto con barra de desplazamiento. El reporte usa reflection para leer el atributo Columna, StringBuilder, formato es-DO y un resumen por marca con Dictionary.
+
+- Problema: el reporte se veía cortado porque el cuadro de texto no tenía barra de desplazamiento y era más alto que la pestaña.
+
+- Cómo lo resolví: activé ScrollBars en Vertical, ajusté la ubicación y el tamaño del cuadro y configuré el Anchor para que se adapte a la ventana.
+
+- Commit: Pantalla de reportes
+
+
+
+

@@ -57,6 +57,8 @@
             nudInicial = new NumericUpDown();
             cmbMotosFin = new ComboBox();
             tabPage4 = new TabPage();
+            txtReporte = new TextBox();
+            btnGenerarReporte = new Button();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dvgMotos).BeginInit();
@@ -66,6 +68,7 @@
             ((System.ComponentModel.ISupportInitialize)dgvCuotas).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudMeses).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudInicial).BeginInit();
+            tabPage4.SuspendLayout();
             SuspendLayout();
             // 
             // tabControl1
@@ -369,12 +372,36 @@
             // 
             // tabPage4
             // 
+            tabPage4.Controls.Add(txtReporte);
+            tabPage4.Controls.Add(btnGenerarReporte);
             tabPage4.Location = new Point(4, 34);
             tabPage4.Name = "tabPage4";
             tabPage4.Size = new Size(970, 506);
             tabPage4.TabIndex = 3;
             tabPage4.Text = "Reportes";
             tabPage4.UseVisualStyleBackColor = true;
+            // 
+            // txtReporte
+            // 
+            txtReporte.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            txtReporte.Font = new Font("Consolas", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtReporte.Location = new Point(10, 60);
+            txtReporte.Multiline = true;
+            txtReporte.Name = "txtReporte";
+            txtReporte.ReadOnly = true;
+            txtReporte.ScrollBars = ScrollBars.Vertical;
+            txtReporte.Size = new Size(930, 380);
+            txtReporte.TabIndex = 1;
+            // 
+            // btnGenerarReporte
+            // 
+            btnGenerarReporte.Location = new Point(8, 3);
+            btnGenerarReporte.Name = "btnGenerarReporte";
+            btnGenerarReporte.Size = new Size(112, 34);
+            btnGenerarReporte.TabIndex = 0;
+            btnGenerarReporte.Text = "Generar reporte";
+            btnGenerarReporte.UseVisualStyleBackColor = true;
+            btnGenerarReporte.Click += btnGenerarReporte_Click;
             // 
             // Form1
             // 
@@ -399,6 +426,8 @@
             ((System.ComponentModel.ISupportInitialize)dgvCuotas).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudMeses).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudInicial).EndInit();
+            tabPage4.ResumeLayout(false);
+            tabPage4.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -433,5 +462,7 @@
         private Label label4;
         private Label label6;
         private Label label5;
+        private TextBox txtReporte;
+        private Button btnGenerarReporte;
     }
 }
