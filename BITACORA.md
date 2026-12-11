@@ -263,3 +263,14 @@ y la otra le "traduce" al cliente el EstadoMoto dándole un mensaje claro si est
 
 
 
+## 2026-12-11 · 15 min
+- Hice: escribí el README con el problema, las 11 reglas del negocio, cómo usar el sistema y la tabla de dónde está cada requisito. También corregí el nombre del archivo de la excepción propia.
+
+- Problema: la tabla del README se veía cortada porque dejé líneas en blanco entre las filas, y un archivo tenía mal escrito el nombre.
+
+- Cómo lo resolví: quité las líneas en blanco y renombré el archivo desde el Explorador de soluciones.
+
+- Commit: README con reglas y tabla de requisitos
+
+
+
